@@ -1,6 +1,7 @@
 // Supabase 연결 정보
-// anon public key 는 사이트에 넣어도 되는 공개용 키입니다. (service_role key 는 절대 넣지 마세요)
+// sb_publishable_ 로 시작하는 공개용 키(publishable key)라 사이트에 넣어도 됩니다. (secret, service_role key 는 절대 넣지 마세요)
+// 이름은 supabaseAnonKey 그대로지만, 값은 예전 anon 키가 아니라 새 publishable 키입니다.
 window.VFT_CONFIG = {
   supabaseUrl: 'https://yldhutxatzstfanadlsg.supabase.co',
-  supabaseAnonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlsZGh1dHhhdHpzdGZhbmFkbHNnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg5MzUwNTYsImV4cCI6MjEwNDUxMTA1Nn0.CHB3qSKZzbAm14GajET4WGavmAS4p9EgdxOC9jBh2is'
+  supabaseAnonKey: 'sb_publishable_XYiIMi_9LEfzyCiB16zeXQ_BGhkxIto'
 };
