@@ -35,16 +35,16 @@ SUN과 BEE의 바이브 코딩 스터디 사이트입니다. 정적 파일(HTML,
 - Supabase 기본 메일 발송은 시간당 보낼 수 있는 수가 적게 제한되어 있습니다. 두 사람이 가입하는 데는 문제없지만, 연달아 여러 번 시도하면 잠시 막힐 수 있습니다.
 
 ### 3. config.js 채우기
-**Project Settings → API**에서 두 값을 복사합니다.
+프로젝트 주소(Project URL)와, **Project Settings → API Keys**의 **Publishable key**를 복사합니다.
 
 ```js
 window.VFT_CONFIG = {
   supabaseUrl: 'https://xxxxxxxx.supabase.co',
-  supabaseAnonKey: 'eyJhbGciOi...'
+  supabaseAnonKey: 'sb_publishable_...'
 };
 ```
 
-`anon public` 키만 넣습니다. `service_role` 키는 절대 넣지 마세요.
+`sb_publishable_`로 시작하는 공개용 키만 넣습니다. `sb_secret_` 키나 `service_role` 키는 절대 넣지 마세요. 예전 `anon` 키(`eyJ...`)는 Supabase가 2027년 초에 지원을 끝낼 예정이라 쓰지 않습니다.
 
 ### 4. GitHub 저장소에 올리기
 GitHub에서 새 저장소(예: `vibe-for-two`)를 만든 뒤, 이 폴더에서:
